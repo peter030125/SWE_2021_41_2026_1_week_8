@@ -24,7 +24,7 @@ list of integers.
 t.
  """
  # TODO: Implement sum_of_squares_of_even
- pass
+ return sum([x**2 for x in even_int_list])
 
 # Main function
 def main():
